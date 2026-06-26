@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <div class="main-calc">
+            <textarea id="expressionInput" placeholder="Type or click buttons to enter expression..."></textarea>
+            <div id="outputDisplay" class="output">Result: 0.0000</div>
+            
+            <div class="button-grid" id="buttonContainer">
+                <button class="calc-btn" data-value="(">(</button>
+                <button class="calc-btn" data-value=")">)</button>
+                <button class="calc-btn" data-value="C">C</button>
+                <button class="calc-btn" data-value="<-"><-</button>
+                
+                <button class="calc-btn" data-value="7">7</button>
+                <button class="calc-btn" data-value="8">8</button>
+                <button class="calc-btn" data-value="9">9</button>
+                <button class="calc-btn" data-value="/">/</button>
+                
+                <button class="calc-btn" data-value="4">4</button>
+                <button class="calc-btn" data-value="5">5</button>
+                <button class="calc-btn" data-value="6">6</button>
+                <button class="calc-btn" data-value="*">*</button>
+                
+                <button class="calc-btn" data-value="1">1</button>
+                <button class="calc-btn" data-value="2">2</button>
+                <button class="calc-btn" data-value="3">3</button>
+                <button class="calc-btn" data-value="-">-</button>
+                
+                <button class="calc-btn" data-value="0">0</button>
+                <button class="calc-btn" data-value=".">.</button>
+                <button class="calc-btn" data-value="^">^</button>
+                <button class="calc-btn" data-value="+">+</button>
+                
+                <button class="calc-btn" data-value="sin(">sin</button>
+                <button class="calc-btn" data-value="cos(">cos</button>
+                <button class="calc-btn" data-value="tan(">tan</button>
+                <button class="calc-btn" data-value="sqrt(">sqrt</button>
+                
+                <button class="calc-btn" data-value="pi">pi</button>
+                <button class="calc-btn" data-value="e">e</button>
+                <button class="calc-btn" data-value="=">=</button>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="section variables-section">
+                <h3>Variables</h3>
+                <div class="var-inputs">
+                    <input type="text" id="varName" placeholder="Name (e.g. x)">
+                    <input type="number" id="varValue" placeholder="Value (e.g. 10)">
+                    <button id="addVarBtn">Add</button>
+                </div>
+                <div id="varError" class="error-msg"></div>
+                <ul id="variablesList">
+                    <li><strong>pi</strong>: 3.1415</li>
+                    <li><strong>e</strong>: 2.7182</li>
+                </ul>
+            </div>
+
+            <div class="section history-section">
+                <h3>History</h3>
+                <ul id="historyList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
